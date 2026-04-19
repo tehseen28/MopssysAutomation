@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Build outputs (rebuilt locally, deployed via FTP; don't commit)
+catalog/view/theme/mopssys/stylesheet/*.css
+catalog/view/theme/mopssys/stylesheet/*.css.map
+catalog/view/theme/mopssys/javascript/*.js
+catalog/view/theme/mopssys/javascript/*.js.map
+
+# Lighthouse reports
+reports/

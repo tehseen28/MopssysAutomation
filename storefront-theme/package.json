@@ -1,0 +1,24 @@
+{
+  "name": "mopssys-storefront-theme",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modern custom storefront theme for the Mopssys OpenCart 2.0.3 store on Bluehost shared hosting.",
+  "scripts": {
+    "build:css": "tailwindcss -i src/css/base.css -o catalog/view/theme/mopssys/stylesheet/mopssys.css --minify",
+    "build:js": "esbuild src/js/main.js --bundle --minify --outfile=catalog/view/theme/mopssys/javascript/mopssys.js",
+    "build": "npm run build:css && npm run build:js",
+    "watch:css": "tailwindcss -i src/css/base.css -o catalog/view/theme/mopssys/stylesheet/mopssys.css --watch",
+    "watch:js": "esbuild src/js/main.js --bundle --sourcemap --outfile=catalog/view/theme/mopssys/javascript/mopssys.js --watch",
+    "webp": "php tools/webp-convert.php",
+    "deploy": "bash tools/deploy.sh",
+    "lighthouse": "bash tools/lighthouse.sh"
+  },
+  "devDependencies": {
+    "alpinejs": "^3.14.1",
+    "esbuild": "^0.24.0",
+    "tailwindcss": "^3.4.13"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

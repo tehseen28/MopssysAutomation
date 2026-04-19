@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<modification>
+    <name>Mopssys Theme</name>
+    <code>mopssys_theme</code>
+    <version>0.1.0</version>
+    <author>Mopssys</author>
+    <link>https://mopssys.com</link>
+    <!--
+        Phase 1: registration only. No DOM injections yet.
+        Phase 2+ adds <head> preload hints, deferred third-party scripts, and
+        loading=lazy / width / height patches for controller-rendered images.
+    -->
+</modification>
